@@ -4,12 +4,12 @@
 
 ## Prototype link
 
-_The public share URL from your build tool._
+[Juno Morning Brief app](https://claude.ai/artifact/GGu7m8E4Jvnshmm2k3z2u6)
 
 _____
 
 ## What it demonstrates
 
-_The one flow this prototype proves._
+Juno Morning Brief is a Slack-style prototype of an AI Associate PM that gives product teams a quick read on feature and migration status, risks and blockers. Each brief highlights the most urgent actions, who needs to act and a draft message to copy, using fictional sample data.
 
 _____
