@@ -6,6 +6,8 @@
 
 [Juno Morning Brief app](https://claude.ai/artifact/GGu7m8E4Jvnshmm2k3z2u6)
 
+(https://claude.ai/artifact/GGu7m8E4Jvnshmm2k3z2u6)
+
 _____
 
 ## What it demonstrates
