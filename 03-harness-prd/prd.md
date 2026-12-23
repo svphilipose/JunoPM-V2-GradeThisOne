@@ -134,7 +134,3 @@ These are decisions on the record, not omissions:
 
 - **Not in the verb list:** sending Slack messages or email, editing Jira or Notion, drafting customer messages, searching the web, and posting a brief on a schedule or to a channel.
 - **Blocked actions:** reading anything outside the approved list, drafting contract, legal or regulator content, any write to Jira or Notion, and any send. The human PM does these.
-
-## Out of scope
-
-Any capability not in the verb list, and any action tiered `blocked`. Both are decisions on the record, not omissions.
