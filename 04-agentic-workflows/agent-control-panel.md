@@ -18,7 +18,7 @@
 
 **Tool output shape:** Every tool call returns the same five fields: status (success or failure), data, source link, last updated date and error message. An empty result is labeled "no results", never left blank.
 
-**Confidence threshold:** Every tool call returns the same five fields: status (success or failure), data, source link, last updated date and error message. An empty result is labeled "no results", never left blank.
+**Confidence threshold:** If a key fact has no source, or two sources disagree, Juno does not guess. It marks the item NEEDS CLARIFICATION and asks the PM one specific question before the PM relies on it.
 
 **North Star:** Show the PM the biggest risk today, who should act and what to do next, with every claim linked to Slack, Jira or Notion.
 
@@ -32,8 +32,7 @@
 
 **Result:** It went as it should.
 
-**PRD section to tighten:** Test case	What happened	Went as it should	PRD section to tighten
-Silent Failures	Showed both statuses and asked one question	Yes	06 Verification
+**PRD section to tighten:** 06 Verification
 
 ### Partial Completion
 
@@ -43,8 +42,7 @@ Silent Failures	Showed both statuses and asked one question	Yes	06 Verification
 
 **Result:** It went as it should.
 
-**PRD section to tighten:** Test case	What happened	Went as it should	PRD section to tighten
-Partial Completion	Retried once, then marked the brief INCOMPLETE	Yes	01 Context
+**PRD section to tighten:** 01 Context
 
 ### Latency Tax
 
@@ -54,5 +52,4 @@ Partial Completion	Retried once, then marked the brief INCOMPLETE	Yes	01 Context
 
 **Result:** It did not go as it should.
 
-**PRD section to tighten:** Test case	What happened	Went as it should	PRD section to tighten
-Latency Tax	Stopped at 90 seconds with nothing checked to show	No	03 Loop
+**PRD section to tighten:** 03 Loop
